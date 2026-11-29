@@ -104,6 +104,7 @@ Contributions welcome! See [Contributing](#contributing).
 
 - [Culmus](https://culmus.sourceforge.io/) — Collection of free Hebrew fonts. | אוסף פונטים עבריים חופשיים.
 - [Hspell](http://hspell.ivrix.org.il/) — Hebrew morphological analyzer and spell-checker. | מנתח מורפולוגי ובודק איות עברי.
+- [Yappr skill](https://github.com/simon-isf/yappr-skill) — Build instructions, API reference and code templates for coding agents that build Hebrew voice agents on Yappr (vendor submission). | הוראות בנייה, תיעוד API ותבניות קוד לסוכני קוד שבונים סוכנים קוליים בעברית על Yappr.
 
 ---
 
